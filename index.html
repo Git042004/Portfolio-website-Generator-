@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Assets/css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <title>Talentify</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div id="main">
+      <div id="left">
+        <div id="lnavr">
+          <a href="#">Home</a>
+          <a href="template.html">Templates</a>
+          <a href="team.html">Our Team</a>
+        </div>
+        <div id="textcenter">
+          <h1>Build Your Professional Portfolio Website in Minutes</h1>
+          <p>No sign-up required. Just fill, download, and impress.</p>
+        </div>
+      </div>
+      <div id="right">
+        <div id="rtop">
+          <div id="rtopleft"></div>
+          <div id="rtopright"></div>
+        </div>
+        <div id="rbottom">
+          <div class="line"></div>
+        </div>
+      </div>
+    </div>
+    <div id="Features">
+      <div id="Featuresheading">
+        <h1>Features</h1>
+      </div>
+      <div id="featurescards">
+        <div class="card card1">
+          <i class="ri-magic-line"></i>
+          <h2>Easy to Use</h2>
+          <p>Create a Porfolion webpage in minutes with a simple interface.</p>
+        </div>
+        <div class="card card2">
+          <i class="ri-file-edit-line"></i>
+          <h2>Professional Templates</h2>
+          <p>Stand out with expertly crafted designs.</p>
+        </div>
+        <div class="card card3">
+          <i class="ri-flashlight-fill"></i>
+          <h2>Instant Download</h2>
+          <p>Get your Portfolio zip folder instantly.</p>
+        </div>
+        <div class="card card4">
+          <i class="ri-shield-check-fill"></i>
+          <h2>Secure & Private</h2>
+          <p>Your information stays safe and confidential.</p>
+        </div>
+      </div>
+    </div>
+    <div id="howitworks">
+      <div id="hiwheading">
+        <h1>How It Works</h1>
+        <p>
+          Follow these simple steps to get your document ready in minutes.Our
+          process is quick, secure, and hassle-free.
+        </p>
+      </div>
+      <div id="hiwcards">
+        <div class="card">
+          <h3>1 . Choose Your Template</h3>
+          <p>
+            Browse our wide range of ready-to-use templates and pick the one
+            that suits your needs best.
+          </p>
+        </div>
+        <div class="card">
+          <h3>2 . Fill Out the Form</h3>
+          <p>
+            Enter your details in our simple, secure form — it only takes a
+            minute to complete.
+          </p>
+        </div>
+        <div class="card">
+          <h3>3 . Download Instantly</h3>
+          <p>
+            Get your ready-to-use file instantly — fully secure and ready to
+            share or print.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div id="cta">
+      <div class="ctaleft">
+        <div class="ctaLtop">
+          <div class="ctaltl"></div>
+          <div class="ctaltr"></div>
+        </div>
+        <div class="ctaLbottom"></div>
+      </div>
+      <div class="ctaright">
+        <div class="textcta">
+          <h1>
+            Your ideal Portfolio file is just a few clicks away — fast, simple, and
+            secure.
+          </h1>
+          <h3>Click here</h3>
+          <a href="template.html">Start Creating Now</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">&copy; 2025 Talentify. All rights reserved.</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      const swiper = new Swiper(".mySwiper", {
+        loop: true,
+        grabCursor: true,
+        spaceBetween: 30,
+        slidesPerView: 1,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+          620: {
+            slidesPerView: 2,
+          },
+          1024: {
+            slidesPerView: 3,
+          },
+        },
+      });
+    </script>
+  </body>
+</html>
